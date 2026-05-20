@@ -1,0 +1,12 @@
+# Dependency folders
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+
+# Logs
+*.log
